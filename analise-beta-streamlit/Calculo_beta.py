@@ -58,7 +58,7 @@ if st.button("Calcular Beta"):
 
         st.subheader("📌 Resultados da Regressão")
         st.write(f"**Beta da {acao}:** {beta}")
-        st.write(f"**{variacao_explicada}%** da variação nos retornos da {acao} é explicada pelo índice {indice}.")
+        st.write(f"**{round(variacao_explicada, 2)}%** da variação nos retornos da {acao} é explicada pelo índice {indice}.")
         st.text(model.summary())
 
         # ==============================
@@ -85,3 +85,4 @@ if st.button("Calcular Beta"):
         ax2.text(x.min(), y.max(), f'Beta = {beta:.2f}', color='red', fontsize=12)
         ax2.grid(True)
         st.pyplot(fig2)
+
