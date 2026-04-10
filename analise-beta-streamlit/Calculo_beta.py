@@ -53,7 +53,7 @@ if st.button("Calcular Beta"):
         X = sm.add_constant(x)
         model = sm.OLS(y, X).fit()
 
-        beta = round(model.params[1], 4)
+        beta = round(model.params.iloc[1], 4)
         variacao_explicada = round(model.rsquared, 4) * 100
 
         st.subheader("📌 Resultados da Regressão")
